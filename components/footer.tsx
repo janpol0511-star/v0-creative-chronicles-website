@@ -62,7 +62,7 @@ export function Footer({ onOpenJobModal }: FooterProps) {
             </div>
             <p className="mb-6 text-muted-foreground">
 <<<<<<< HEAD
-              JanpolcoronadoTransforming the publishing industry through dedicated sales excellence and innovative solutions.
+              JanpolcoronadotestingtestingTransforming the publishing industry through dedicated sales excellence and innovative solutions.
 =======
               Transforming the publishing industry through dedicated sales excellence and innovative solutions.
 >>>>>>> dd764d18a07fd7933dcfdd9cdb0aaf03c7166f38
